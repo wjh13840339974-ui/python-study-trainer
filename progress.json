@@ -1,0 +1,89 @@
+{
+  "chapters": {
+    "Python 基础": {
+      "completed": false,
+      "run_count": 0,
+      "error_types": [],
+      "last_studied": ""
+    },
+    "NumPy 数组": {
+      "completed": false,
+      "run_count": 0,
+      "error_types": [],
+      "last_studied": ""
+    },
+    "Pandas 表格": {
+      "completed": false,
+      "run_count": 0,
+      "error_types": [],
+      "last_studied": ""
+    },
+    "Matplotlib 画图": {
+      "completed": false,
+      "run_count": 0,
+      "error_types": [],
+      "last_studied": ""
+    },
+    "机器学习基础": {
+      "completed": false,
+      "run_count": 0,
+      "error_types": [],
+      "last_studied": ""
+    },
+    "PyTorch MLP 入门": {
+      "completed": false,
+      "run_count": 0,
+      "error_types": [],
+      "last_studied": ""
+    },
+    "CSV 数据上传练习": {
+      "completed": false,
+      "run_count": 0,
+      "error_types": [],
+      "last_studied": ""
+    },
+    "Python 底层思维入门": {
+      "completed": false,
+      "run_count": 0,
+      "error_types": [],
+      "last_studied": ""
+    },
+    "初学者常见误区": {
+      "completed": false,
+      "run_count": 0,
+      "error_types": [],
+      "last_studied": ""
+    },
+    "把想法翻译成代码": {
+      "completed": false,
+      "run_count": 0,
+      "error_types": [],
+      "last_studied": ""
+    },
+    "科研应用扩展：海洋与 AI 示例": {
+      "completed": false,
+      "run_count": 0,
+      "error_types": [],
+      "last_studied": ""
+    },
+    "小项目闯关": {
+      "completed": false,
+      "run_count": 0,
+      "error_types": [],
+      "last_studied": ""
+    },
+    "Python 术语小词典": {
+      "completed": false,
+      "run_count": 0,
+      "error_types": [],
+      "last_studied": ""
+    },
+    "学习数据管理": {
+      "last_studied": "",
+      "run_count": 0,
+      "error_types": [],
+      "completed": false
+    }
+  },
+  "last_chapter": "Pandas 表格"
+}
